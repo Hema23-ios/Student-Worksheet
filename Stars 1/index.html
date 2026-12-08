@@ -1,33 +1,309 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stars 1</title>
-    
+
+    <title>Grade 7 - MS Excel</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+        }
+
+        /* Header */
+        .header {
+            background: #2e75b6;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        .header p {
+            margin: 8px 0 0;
+            font-size: 16px;
+        }
+
+        /* Main container */
+        .container {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #2e75b6;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* Cards */
+        .card {
+            display: flex;
+            align-items: center;
+            background: white;
+            margin: 15px 0;
+            padding: 18px 22px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #333;
+            border: 1px solid #d9e5f2;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.14);
+            border-color: #2e75b6;
+        }
+
+        /* Number */
+        .number {
+            min-width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #2e75b6;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin-right: 18px;
+        }
+
+        /* Icon */
+        .icon {
+            font-size: 30px;
+            margin-right: 15px;
+        }
+
+        /* Text */
+        .content {
+            flex: 1;
+        }
+
+        .content h3 {
+            margin: 0 0 5px;
+            color: #1a5dab;
+            font-size: 18px;
+        }
+
+        .content p {
+            margin: 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Open button */
+        .open-button {
+            background: #e8f1fb;
+            color: #1a5dab;
+            padding: 9px 15px;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        /* Back button */
+        .back {
+            display: block;
+            width: fit-content;
+            margin: 35px auto 10px;
+            padding: 11px 20px;
+            background: white;
+            border: 1px solid #b8d4f5;
+            border-radius: 8px;
+            color: #2e75b6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back:hover {
+            background: #e8f1fb;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            .card {
+                padding: 15px;
+            }
+
+            .number {
+                min-width: 40px;
+                height: 40px;
+                font-size: 17px;
+                margin-right: 10px;
+            }
+
+            .icon {
+                font-size: 25px;
+                margin-right: 10px;
+            }
+
+            .content h3 {
+                font-size: 15px;
+            }
+
+            .content p {
+                font-size: 12px;
+            }
+
+            .open-button {
+                display: none;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
 
-    <h1>⭐ Stars 1</h1>
+    <!-- Header -->
+    <div class="header">
 
-<p>Click the button below to open the Excel activity.</p>
+        <h1>📊 ⭐ Stars 1- MS Excel</h1>
 
-<a href="Excel_Activity_AutoSum.xlsx" target="_blank" class="excel-btn">
-    📗 Open AutoSum Activity
-</a>    
-<br> <br> <br>
-    <a href="MS Excel-Text Functions.xlsx" target="_blank" class="excel-btn">
-    📗 Open Text Functions- Activity
-</a>   
+        <p>
+            Worksheets, Instructions & Activities
+        </p>
 
-    <br> <br> <br>
-    <a href="Grade-Stars 1_SA_1.xlsx" target="_blank" class="excel-btn">
-    📗 Open SA-1 Term Exam- Activity
-</a> 
-    <br> <br> <br>
-    <a href="MS Excel- Flash Fill.xlsx" target="_blank" class="excel-btn">
-    📗 Open Flash Fill- Activity
-</a>  
-    
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <h2 class="section-title">
+            Excel Learning Activities
+        </h2>
+
+
+        <!-- 1. AutoSum -->
+        <a class="card"
+           href="1. Excel_Activity_AutoSum.xlsx"
+           target="_blank">
+
+            <div class="number">1</div>
+
+            <div class="icon">📗</div>
+
+            <div class="content">
+
+                <h3>MS Excel – AutoSum </h3>
+
+                <p>
+                    Practice activity on AutoSum in MS Excel.
+                </p>
+
+            </div>
+
+            <div class="open-button">
+                Open Worksheet →
+            </div>
+
+        </a>
+
+ <!-- 2. Text Functions -->
+        <a class="card"
+           href="2. MS Excel-Text Functions.xlsx"
+           target="_blank">
+
+            <div class="number">2</div>
+
+            <div class="icon">📗</div>
+
+            <div class="content">
+
+                <h3>MS Excel – Text Functions </h3>
+
+                <p>
+                    Practice activity on Text Functions in MS Excel.
+                </p>
+
+            </div>
+
+            <div class="open-button">
+                Open Worksheet →
+            </div>
+
+        </a>
+  <br> 
+         <!-- 3. SA-1 Term Exam -->
+        <a class="card"
+           href="3. Grade-Stars 1_SA_1.xlsx"
+           target="_blank">
+
+            <div class="number">3</div>
+            <div class="icon">📗</div>
+            <div class="content">
+                <h3>MS Excel – SA-1 Term Exam </h3>
+                <p>
+                    Practice activity on SA-1 Term Exam in MS Excel.
+                </p>
+            </div>
+            <div class="open-button">
+                Open Worksheet →
+            </div>
+        </a>
+
+    <br> 
+
+     <!-- 4. Flash Fill -->
+        <a class="card"
+           href="4. MS Excel- Flash Fill.xlsx"
+           target="_blank">
+
+            <div class="number">4</div>
+            <div class="icon">📗 </div>
+            <div class="content">
+                <h3>MS Excel – Flash Fill </h3>
+                <p>
+                    Practice activity on Flash Fill in MS Excel.
+                </p>
+            </div>
+            <div class="open-button">
+                Open Worksheet →
+            </div>
+        </a>    
+     
+
+    <br> 
+
+     <!-- 5. Sorting Data -->
+        <a class="card"
+           href="5. MS Excel-Sorting Data.xlsx"
+           target="_blank">
+
+            <div class="number">5</div>
+            <div class="icon">📗 </div>
+            <div class="content">
+                <h3>MS Excel – Sorting Data </h3>
+                <p>
+                    Practice activity on Sorting Data in MS Excel.
+                </p>
+            </div>
+            <div class="open-button">
+                Open Worksheet →
+            </div>
+        </a>
 </body>
 </html>
